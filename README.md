@@ -219,6 +219,6 @@ now create new dashboard by updating an Node Exporter full
 | Prometheus 2.0 Stats | **3662**  | Prometheus internal metrics  |
 | Docker Monitoring    | **193**   | Container metrics            |
 | System Monitoring    | **10502** | CPU, RAM, Disk, Network      |
-
+| K8s    Monitoring    | **15661** | Pod, Nodes, Namespace, Network      |
 
 
